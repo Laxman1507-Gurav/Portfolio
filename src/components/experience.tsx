@@ -46,6 +46,14 @@ const experienceData: TimelineItem[] = [
     description: 'Successfully completed a Software Developer Internship at InfraNex Developers, gaining hands-on experience in developing and maintaining web applications, collaborating with cross-functional teams, and contributing to various stages of the software development lifecycle.',
     type: 'Experience',
   },
+  {
+    id: 3,
+    year: 'November 2026 - December 2026',
+    title: 'Full Stack Development intern',
+    company: 'Cognifyz IT Solutions Pvt. Ltd.',
+    description: 'Successfully completed a Full Stack Development Internship at Cognifyz IT Solutions, Working on the assigned tasks and projects helped me strengthen my technical skills, improve my problem-solving abilities, and gain practical development experience.',
+    type: 'Experience',
+  },
 ];
 
 const Experience: React.FC = () => {
